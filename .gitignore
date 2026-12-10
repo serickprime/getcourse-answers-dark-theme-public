@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.zip
+*.crx
+*.pem
+*.crx.key
+
+# OpenCode local/runtime data
+.opencode/*.local
+opencode.local.json
+
+# Private capture / analysis artifacts (never commit)
+# These may contain GetCourse DOM snapshots, student data, or screenshots.
+getcourse-structure.json
+**/getcourse-structure.json
+*structure*.json
+private/
+captures/
+raw-exports/
+screenshots/
+*.har
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.token
+cookies.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Logs and temp
+*.log
+npm-debug.log*
+coverage/
+.tmp/
+tmp/

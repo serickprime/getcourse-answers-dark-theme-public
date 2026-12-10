@@ -1,0 +1,19 @@
+{
+  "name": "getcourse-answers-dark-theme",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Personal Chrome Manifest V3 extension that applies a graphite dark theme to GetCourse answers pages (university.zerocoder.ru).",
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-manifest.mjs",
+    "guard": "node scripts/guard.mjs",
+    "test": "node --test",
+    "check": "npm run guard && npm run validate && npm test && npm run build",
+    "icons": "node scripts/generate-icons.mjs"
+  }
+}

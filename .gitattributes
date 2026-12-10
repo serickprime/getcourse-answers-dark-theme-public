@@ -1,0 +1,10 @@
+# Normalize line endings across platforms.
+* text=auto eol=lf
+
+# Binary assets.
+*.png binary
+*.crx binary
+*.pem binary
+
+# Keep generated/lock files as-is.
+package-lock.json text eol=lf
